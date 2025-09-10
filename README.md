@@ -15,3 +15,12 @@ To run the notebook:
 
 1. Open `image_augmentation.ipynb` in Google Colab
 2. Run the cells that relate to the experiment you are interested in to view the original and transformed images and speedup graphs.
+
+
+## Experiments
+
+- Execution time / speedup as the number of cores varies
+- Execution time / speedup as the number of images varies
+- Execution time / speedup as the image resolution varies
+- Execution time / speedup as the batch size varies
+
